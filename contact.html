@@ -4,7 +4,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <meta name="description" content="Contact Inkweb Solution Technology for website development, IT support, social media management and practical technology solutions.">
     <meta name="theme-color" content="#0B1F3A">
 
@@ -19,20 +18,23 @@
 
 <body>
 
-    <!-- WEBSITE HEADER -->
+    <!-- Header -->
     <header class="site-header">
         <div class="container header-container">
 
-            <a href="index.html" class="brand" aria-label="Inkweb Solution Technology home">
+            <a href="index.html" class="brand">
                 <span class="brand-mark">IS</span>
-                <span class="brand-name">Inkweb Solution <strong>Technology</strong></span>
+                <span class="brand-name">
+                    Inkweb Solution<strong>Technology</strong>
+                </span>
             </a>
 
-            <button class="menu-toggle" id="menuToggle"
-                type="button"
-                aria-label="Open navigation menu"
-                aria-expanded="false"
-                aria-controls="mainNavigation">
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="mainNavigation"
+                    type="button">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -51,225 +53,172 @@
     </header>
 
 
-    <!-- MAIN CONTENT -->
     <main>
 
-        <!-- CONTACT HERO -->
+        <!-- Contact Hero -->
         <section class="contact-hero">
             <div class="container">
+                <span class="section-tag">Get in Touch</span>
 
-                <span class="section-tag">GET IN TOUCH</span>
-
-                <h1>Let's Discuss Your Next Technology Project.</h1>
+                <h1>Let's Talk About Your Next Project</h1>
 
                 <p>
-                    Have a business challenge, a project idea or a technology
-                    need? Tell us what you are looking to achieve. We would be
-                    glad to explore how Inkweb Solution Technology can help.
+                    Have a project, business challenge or technology need?
+                    Get in touch with Inkweb Solution Technology.
+                    We would be glad to understand your needs and explore
+                    how we can help.
                 </p>
-
             </div>
         </section>
 
 
-        <!-- CONTACT SECTION -->
+        <!-- Contact Information and Form -->
         <section class="contact-main-section">
             <div class="container contact-main-grid">
 
-                <!-- CONTACT INFORMATION -->
+                <!-- Contact Information -->
                 <div class="contact-information">
 
-                    <span class="section-tag">START A CONVERSATION</span>
+                    <span class="section-tag">Contact Inkweb</span>
 
                     <h2>How Can We Help You?</h2>
 
                     <p>
-                        Whether you need a professional website, technical
-                        support, social media management or help improving
-                        your business processes, we welcome your enquiry.
+                        Whether you need a professional website, reliable
+                        IT support, social media management or practical
+                        technology solutions, send us an enquiry.
                     </p>
-
 
                     <div class="contact-information-card">
                         <div class="contact-icon">01</div>
-
                         <div>
-                            <h3>Tell Us About Your Needs</h3>
-                            <p>
-                                Describe your project, challenge or the
-                                service you are interested in.
-                            </p>
+                            <h3>Website Development</h3>
+                            <p>Discuss your website or digital project requirements.</p>
                         </div>
                     </div>
-
 
                     <div class="contact-information-card">
                         <div class="contact-icon">02</div>
-
                         <div>
-                            <h3>Let's Understand Your Goals</h3>
-                            <p>
-                                We can review your enquiry and identify
-                                practical ways to support your objectives.
-                            </p>
+                            <h3>IT and ICT Support</h3>
+                            <p>Tell us about your technical support or ICT needs.</p>
                         </div>
                     </div>
-
 
                     <div class="contact-information-card">
                         <div class="contact-icon">03</div>
-
                         <div>
-                            <h3>Explore the Next Steps</h3>
-                            <p>
-                                We can discuss the project requirements,
-                                scope and possible way forward.
-                            </p>
+                            <h3>Business Enquiries</h3>
+                            <p>Contact us about partnerships, consultations and service quotations.</p>
                         </div>
                     </div>
 
-
                     <div class="contact-note">
-                        <h3>Our Approach</h3>
+                        <strong>Our approach</strong>
                         <p>
-                            Smart Technology. Practical Solutions.
-                            Business Growth.
+                            Every enquiry matters. We aim to understand
+                            your requirements and discuss practical solutions.
                         </p>
                     </div>
 
                 </div>
 
 
-                <!-- CONTACT FORM -->
+                <!-- Contact Form -->
                 <div class="contact-form-wrapper">
 
                     <div class="contact-form-heading">
-                        <span class="section-tag">SEND AN ENQUIRY</span>
-
-                        <h2>Tell Us About Your Project</h2>
-
-                        <p>
-                            Complete the form below and provide as much
-                            relevant detail as possible.
-                        </p>
+                        <span class="section-tag">Send an Enquiry</span>
+                        <h2>Tell Us About Your Needs</h2>
+                        <p>Complete the form below and submit your message.</p>
                     </div>
 
-
-                    <!-- NETLIFY CONTACT FORM -->
                     <form
-                        name="contact"
+                        class="contact-form"
+                        action="https://formspree.io/f/myejlgll"
                         method="POST"
-                        data-netlify="true"
-                        netlify-honeypot="bot-field"
-                        class="contact-form">
+                    >
 
-                        <input type="hidden" name="form-name" value="contact">
+                        <input type="hidden" name="_subject" value="New Website Enquiry - Inkweb Solution Technology">
 
-                        <div hidden>
-                            <label>
-                                Do not fill this out:
-                                <input name="bot-field">
-                            </label>
-                        </div>
-
+                        <!-- Spam protection -->
+                        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
 
                         <div class="form-group">
                             <label for="fullName">Full Name *</label>
-
                             <input
                                 type="text"
                                 id="fullName"
-                                name="fullName"
+                                name="name"
                                 placeholder="Enter your full name"
                                 autocomplete="name"
-                                required>
+                                required
+                            >
                         </div>
-
 
                         <div class="form-group">
                             <label for="email">Email Address *</label>
-
                             <input
                                 type="email"
                                 id="email"
                                 name="email"
                                 placeholder="Enter your email address"
                                 autocomplete="email"
-                                required>
+                                required
+                            >
                         </div>
 
-
                         <div class="form-group">
-                            <label for="organisation">Organisation / Business</label>
-
+                            <label for="organisation">Organisation or Business</label>
                             <input
                                 type="text"
                                 id="organisation"
                                 name="organisation"
                                 placeholder="Enter your organisation name (optional)"
-                                autocomplete="organization">
+                                autocomplete="organization"
+                            >
                         </div>
 
-
                         <div class="form-group">
-                            <label for="service">Service You Are Interested In *</label>
-
+                            <label for="service">Service of Interest *</label>
                             <select id="service" name="service" required>
                                 <option value="">Select a service</option>
-
-                                <option value="Web Development and Digital Solutions">
-                                    Web Development & Digital Solutions
-                                </option>
-
-                                <option value="IT Support and ICT Solutions">
-                                    IT Support & ICT Solutions
-                                </option>
-
-                                <option value="Social Media Management and Digital Media">
-                                    Social Media Management & Digital Media
-                                </option>
-
-                                <option value="AI Automation and Business Process Solutions">
-                                    AI Automation & Business Process Solutions
-                                </option>
-
-                                <option value="Other Enquiry">
-                                    Other Enquiry
-                                </option>
+                                <option value="Web Development and Digital Solutions">Web Development & Digital Solutions</option>
+                                <option value="IT Support and ICT Solutions">IT Support & ICT Solutions</option>
+                                <option value="Social Media Management and Digital Media">Social Media Management & Digital Media</option>
+                                <option value="AI Automation and Business Process Solutions">AI Automation & Business Process Solutions</option>
+                                <option value="General Enquiry">General Enquiry</option>
+                                <option value="Other">Other</option>
                             </select>
                         </div>
 
-
                         <div class="form-group">
-                            <label for="subject">Project Subject</label>
-
+                            <label for="subject">Subject</label>
                             <input
                                 type="text"
                                 id="subject"
                                 name="subject"
-                                placeholder="Briefly describe your project">
+                                placeholder="What is your enquiry about?"
+                            >
                         </div>
-
 
                         <div class="form-group">
                             <label for="message">Your Message *</label>
-
                             <textarea
                                 id="message"
                                 name="message"
                                 rows="6"
-                                placeholder="Tell us more about your project or requirements..."
-                                required></textarea>
+                                placeholder="Tell us about your project or requirements..."
+                                required
+                            ></textarea>
                         </div>
-
 
                         <button type="submit" class="btn btn-primary contact-submit">
                             Submit Enquiry
                         </button>
 
                         <p class="form-disclaimer">
-                            Your information will be used to review and
-                            respond to your enquiry.
+                            Your information will be used to respond to your enquiry.
                         </p>
 
                     </form>
@@ -280,35 +229,30 @@
         </section>
 
 
-        <!-- CONTACT CTA -->
+        <!-- Contact Call to Action -->
         <section class="contact-cta-section">
-            <div class="container">
+            <div class="container contact-cta-content">
 
-                <div class="contact-cta-content">
+                <span class="contact-cta-tag">Inkweb Solution Technology</span>
 
-                    <span class="contact-cta-tag">
-                        SMART TECHNOLOGY. PRACTICAL SOLUTIONS.
-                    </span>
+                <h2>Let's Build Something Practical Together</h2>
 
-                    <h2>Let's Find the Right Solution for Your Needs.</h2>
+                <p>
+                    Smart technology. Practical solutions. Business growth.
+                    Let's explore how technology can support your goals.
+                </p>
 
-                    <p>
-                        We welcome enquiries from businesses,
-                        organisations, institutions and individuals.
-                    </p>
+                <a href="services.html" class="btn btn-secondary">
+                    Explore Our Services
+                </a>
 
-                    <a href="services.html" class="btn btn-primary">
-                        Explore Our Services
-                    </a>
-
-                </div>
             </div>
         </section>
 
     </main>
 
 
-    <!-- WEBSITE FOOTER -->
+    <!-- Footer -->
     <footer class="site-footer">
         <div class="container">
 
@@ -316,63 +260,41 @@
 
                 <div class="footer-column footer-about">
                     <a href="index.html" class="footer-brand">
-                        <span class="brand-mark">IS</span>
-                        <span>Inkweb Solution Technology</span>
+                        Inkweb Solution Technology
                     </a>
 
-                    <p>
-                        Smart Technology. Practical Solutions.
-                        Business Growth.
-                    </p>
+                    <p>Smart Technology. Practical Solutions. Business Growth.</p>
 
                     <p class="footer-description">
-                        Delivering practical technology and digital
-                        solutions that help businesses and organisations
-                        work smarter and grow.
+                        Practical technology and digital solutions for
+                        businesses, organisations and individuals.
                     </p>
                 </div>
-
 
                 <div class="footer-column">
                     <h3>Quick Links</h3>
-
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="services.html">Services</a></li>
-                        <li><a href="portfolio.html">Portfolio</a></li>
-                        <li><a href="contact.html">Contact Us</a></li>
-                    </ul>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="services.html">Services</a>
+                    <a href="portfolio.html">Portfolio</a>
+                    <a href="contact.html">Contact Us</a>
                 </div>
-
 
                 <div class="footer-column">
                     <h3>Our Services</h3>
-
-                    <ul>
-                        <li><a href="services.html">Web Development</a></li>
-                        <li><a href="services.html">IT Support</a></li>
-                        <li><a href="services.html">Social Media Management</a></li>
-                        <li><a href="services.html">AI Automation</a></li>
-                    </ul>
+                    <a href="services.html">Web Development</a>
+                    <a href="services.html">IT Support</a>
+                    <a href="services.html">Social Media Management</a>
+                    <a href="services.html">AI Automation</a>
                 </div>
-
 
                 <div class="footer-column">
                     <h3>Get in Touch</h3>
-
-                    <p>
-                        Have a project or technology challenge?
-                        Let's discuss how we can help.
-                    </p>
-
-                    <a href="contact.html" class="footer-contact-link">
-                        Contact Inkweb
-                    </a>
+                    <p>Have a project or business enquiry?</p>
+                    <a href="contact.html">Send Us an Enquiry</a>
                 </div>
 
             </div>
-
 
             <div class="footer-bottom">
                 <p>
