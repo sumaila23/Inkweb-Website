@@ -1,89 +1,34 @@
 # Inkweb Solution Technology Website
 
-## Project Overview
-Development of the official website for
-Inkweb Solution Technology.
+A responsive multi-page website for Inkweb Solution Technology, built with HTML, CSS and vanilla JavaScript. The site presents the business, services and selected work, and provides an enquiry form.
 
-## Project Objective
-To establish a professional online presence
-that showcases the company's services,
-attracts potential clients and generates
-business enquiries.
+## Technology stack
+- HTML5, CSS3 and vanilla JavaScript
+- Google Fonts (Inter)
+- Formspree contact form processing
+- GitHub source control
+- Vercel deployment
 
-## Technology Stack
-- HTML5
-- CSS3
-- JavaScript
-- Visual Studio Code
-- GitHub
-- Netlify
+## Pages
+- `index.html` — Home
+- `about.html` — About Us
+- `services.html` — Services
+- `portfolio.html` — Portfolio
+- `contact.html` — Contact Us
 
-## Brand Identity
-- Primary: Sky Blue
-- Secondary: Deep Navy
-- Background: White
+## Run locally
+Open the folder in Visual Studio Code and launch `index.html` with the Live Server extension.
 
-## Main Services
-1. Web Development & Digital Solutions
-2. IT Support & ICT Solutions
-3. Social Media Management & Digital Media
-4. AI Automation & Business Process Solutions
+## Publish updates
+```bash
+git add .
+git commit -m "Describe the website update"
+git push
+```
+The connected Vercel project should deploy changes pushed to the production branch.
 
-## Website Pages
-- Home
-- About Us
-- Services
-- Portfolio
-- Contact Us
+## Documentation
+See `docs/technical-documentation.md` for the implementation record and `docs/user-maintenance-guide.md` for routine content and publishing updates.
 
-## Project Status
-Initial development setup completed.
-
-
-## Current Development Status
-
-- Project setup completed.
-- Initial homepage structure implemented.
-- Responsive navigation and hero section implemented.
-- Four service preview cards implemented.
-- Why Choose Inkweb section completed.
-- Remaining homepage sections are under development.
-
-
-## Current Development Status
-
-- Project setup completed.
-- Initial homepage structure implemented.
-- Responsive navigation and hero section implemented.
-- Four service preview cards implemented.
-- Why Choose Inkweb section completed.
-- Who We Serve section completed.
-- How We Work, Contact section and footer are still under development.
-
-- Main homepage sections completed.
-- Responsive footer implemented.
-- Homepage refinement and quality assurance underway.
-- Remaining website pages not yet implemented.
-
-- Homepage completed and initial quality checks passed.
-- About Us page implemented.
-- About page mission, vision and core values added.
-- Responsive layouts implemented for the About page.
-- Services, Portfolio and Contact pages remain under development.
-
-- [x] Homepage completed.
-- [x] About Us page completed.
-- [ ] Services page.
-- [ ] Portfolio page.
-- [ ] Contact page.
-- [x] Homepage completed.
-- [x] About Us page completed.
-- [x] Services page completed.
-- [ ] Portfolio page.
-- [ ] Contact page.
-
-- [x] Homepage completed.
-- [x] About Us page completed.
-- [x] Services page completed.
-- [x] Portfolio page completed.
-- [ ] Contact page.
+## Current status
+The five HTML pages, shared stylesheet, shared JavaScript, brand assets, homepage hero image and Formspree enquiry form are present. Test the full website locally and on the deployed domain after applying updates.

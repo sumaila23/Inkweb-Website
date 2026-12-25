@@ -1875,3 +1875,22 @@ select:focus-visible {
     }
 
 }
+
+
+/* =====================================================
+   BRAND ASSETS AND HOMEPAGE HERO REFINEMENTS
+===================================================== */
+.brand { gap: 0; }
+.brand-logo { width: 190px; height: auto; max-height: 62px; object-fit: contain; }
+.footer-logo { width: 205px; height: auto; max-height: 70px; object-fit: contain; }
+.hero-layout { display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 48px; }
+.hero-content { max-width: none; }
+.hero-content h1 { max-width: 720px; }
+.hero-content p { max-width: 650px; }
+.hero-visual { min-width: 0; border: 1px solid rgba(255,255,255,.16); border-radius: 18px; overflow: hidden; box-shadow: 0 24px 65px rgba(0,0,0,.28); }
+.hero-visual img { width: 100%; height: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.text-link { display: inline-block; margin-top: 15px; color: var(--sky-blue); font-size: 13px; font-weight: 800; }
+.text-link:hover { color: var(--navy); }
+:focus-visible { outline: 3px solid var(--sky-blue-light); outline-offset: 3px; }
+@media (max-width: 950px) { .hero-layout { grid-template-columns: 1fr; gap: 34px; } .hero-content { max-width: 780px; } .hero-visual { max-width: 720px; } }
+@media (max-width: 480px) { .brand-logo { width: 160px; max-height: 54px; } .footer-logo { width: 185px; } }
